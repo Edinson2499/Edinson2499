@@ -35,6 +35,7 @@ En Alkosto atiendo POS, periféricos, impresoras, datáfonos, conectividad y sof
 
 | Proyecto | Qué resuelve | Tecnologías |
 |---|---|---|
+| [**LogHunter**](https://github.com/Edinson2499/log-hunter) | Analiza logs SSH, sudo y web, detecta ataques, los mapea a MITRE ATT&CK y enriquece IOCs con reputación externa | Python · SOC · MITRE ATT&CK |
 | [**Store Operations Agent**](https://github.com/Edinson2499/store-ops-agent) | Operaciones de inventario y ventas, consulta del clima y creación de tickets con aprobación humana | Python · SQLite · Agentes |
 | [**RAG Docs Assistant**](https://github.com/Edinson2499/rag-docs-assistant) | Consulta vencimientos tributarios de la DIAN con respuestas basadas en documentos y fuentes citadas | Python · Ollama · RAG |
 | [**RAG Production System**](https://github.com/Edinson2499/rag-production-system) | Asistente RAG para soporte e incidencias operativas con búsqueda híbrida y citas | FastAPI · LangChain · PostgreSQL/pgvector |

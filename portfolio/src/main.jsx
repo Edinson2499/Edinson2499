@@ -11,6 +11,13 @@ const links = {
 
 const projects = [
   {
+    name: 'LogHunter',
+    category: 'Ciberseguridad',
+    description: 'Analizador SOC de logs SSH, sudo y servidores web con detección de ataques, mapeo MITRE ATT&CK y enriquecimiento de IOCs.',
+    stack: 'Python · SOC · MITRE ATT&CK · VirusTotal · AbuseIPDB',
+    url: 'https://github.com/Edinson2499/log-hunter',
+  },
+  {
     name: 'Store Operations Agent',
     category: 'IA',
     description: 'Agente para una tienda ficticia que consulta inventario y ventas, calcula operaciones, revisa el clima y crea tickets con aprobación humana.',
@@ -176,7 +183,7 @@ function App() {
               <p>Una selección de repositorios públicos donde exploro IA, soporte y desarrollo.</p>
             </div>
             <div className="filters" role="group" aria-label="Filtrar proyectos">
-              {['Todos', 'IA', 'Soporte TI', 'Desarrollo'].map((option) => (
+              {['Todos', 'IA', 'Ciberseguridad', 'Soporte TI', 'Desarrollo'].map((option) => (
                 <button key={option} className={filter === option ? 'active' : ''} aria-pressed={filter === option} onClick={() => setFilter(option)}>{option}</button>
               ))}
             </div>
