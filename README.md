@@ -31,4 +31,4 @@ Soy estudiante de Ingeniería de Sistemas y Computación, con materias terminada
 
 ## Currículum interactivo
 
-El código de mi currículum web está en [`portfolio/`](portfolio/). Incluye experiencia, formación, proyectos y contacto; las instrucciones para ejecutarlo están en su [README](portfolio/README.md).
+El código de mi currículum web está en [`portfolio/`]([portfolio/](https://edinson2499.github.io/Edinson2499/)). Incluye experiencia, formación, proyectos y contacto; las instrucciones para ejecutarlo están en su [README](portfolio/README.md).
