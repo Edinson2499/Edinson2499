@@ -11,6 +11,20 @@ const links = {
 
 const projects = [
   {
+    name: 'Store Operations Agent',
+    category: 'IA',
+    description: 'Agente para una tienda ficticia que consulta inventario y ventas, calcula operaciones, revisa el clima y crea tickets con aprobación humana.',
+    stack: 'Python · SQLite · Agentes · Weather API',
+    url: 'https://github.com/Edinson2499/store-ops-agent',
+  },
+  {
+    name: 'RAG Docs Assistant',
+    category: 'IA',
+    description: 'Asistente RAG para consultar vencimientos tributarios de la DIAN con búsqueda híbrida, Ollama y fuentes citadas.',
+    stack: 'Python · Ollama · RAG · Búsqueda híbrida',
+    url: 'https://github.com/Edinson2499/rag-docs-assistant',
+  },
+  {
     name: 'RAG Production System',
     category: 'IA',
     description: 'Asistente de soporte e incidencias con búsqueda híbrida y respuestas basadas en documentación con referencias.',
@@ -23,6 +37,20 @@ const projects = [
     description: 'Agente para analizar incidencias, consultar una base de conocimiento y escalar casos para aprobación humana.',
     stack: 'Python · FastAPI · AWS',
     url: 'https://github.com/Edinson2499/SoporteTI-Agent',
+  },
+  {
+    name: 'Planificador de procesos de CPU',
+    category: 'Desarrollo',
+    description: 'Simulación de planificación de procesos con estados, colas y cálculo de tiempos para algoritmos como FCFS, SJF, Round Robin y prioridades.',
+    stack: 'Java · Algoritmos · Sistemas operativos',
+    url: 'https://github.com/Edinson2499/Planificador-de-Procesos-de-CPU',
+  },
+  {
+    name: 'Gestión de citas médicas',
+    category: 'Desarrollo',
+    description: 'Aplicación para gestionar citas médicas y operaciones administrativas con una interfaz web.',
+    stack: 'Java · JavaScript · HTML · CSS',
+    url: 'https://github.com/Edinson2499/GestionCitasMedicas',
   },
   {
     name: 'Estructuras de datos',
@@ -201,4 +229,8 @@ function App() {
   );
 }
 
-createRoot(document.getElementById('root')).render(<App />);
+const rootElement = document.getElementById('root');
+if (!rootElement._reactPortfolioRoot) {
+  rootElement._reactPortfolioRoot = createRoot(rootElement);
+}
+rootElement._reactPortfolioRoot.render(<App />);
