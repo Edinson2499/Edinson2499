@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 
@@ -73,8 +73,39 @@ function ExternalLink({ href, children, className }) {
 
 function App() {
   const [filter, setFilter] = useState('Todos');
-  const [dark, setDark] = useState(false);
-  const visibleProjects = filter === 'Todos' ? projects : projects.filter((project) => project.category === filter);
+  const [search, setSearch] = useState('');
+  const [copyStatus, setCopyStatus] = useState('');
+  const [dark, setDark] = useState(() => {
+    try {
+      const saved = localStorage.getItem('portfolio-theme');
+      return saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    } catch {
+      return false;
+    }
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem('portfolio-theme', dark ? 'dark' : 'light');
+    } catch {
+      // El tema sigue funcionando durante la visita si el almacenamiento no está disponible.
+    }
+  }, [dark]);
+
+  const query = search.trim().toLocaleLowerCase('es');
+  const visibleProjects = projects.filter((project) =>
+    (filter === 'Todos' || project.category === filter)
+    && [project.name, project.category, project.description, project.stack]
+      .some((value) => value.toLocaleLowerCase('es').includes(query))
+  );
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(links.email.replace('mailto:', ''));
+      setCopyStatus('Correo copiado.');
+    } catch {
+      setCopyStatus('No se pudo copiar. Usa el enlace de correo.');
+    }
+  }
 
   return (
     <div className={`app${dark ? ' dark' : ''}`}>
@@ -149,12 +180,16 @@ function App() {
             </div>
             <div className="filters" role="group" aria-label="Filtrar proyectos">
               {['Todos', 'IA', 'Soporte TI', 'Desarrollo'].map((option) => (
-                <button key={option} className={filter === option ? 'active' : ''} aria-pressed={filter === option} onClick={() => setFilter(option)}>{option}</button>
+                <button key={option} className={filter === option ? 'active' : ''} aria-pressed={filter === option} aria-controls="lista-proyectos" onClick={() => setFilter(option)}>{option}</button>
               ))}
             </div>
-            <div className="project-grid" aria-live="polite">
-              {visibleProjects.map((project) => (
-                <article className="project-card" key={project.name}>
+            <label className="search-label" htmlFor="buscar-proyectos">Buscar por tecnología o palabra clave</label>
+            <input id="buscar-proyectos" className="project-search" type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Por ejemplo: Python, React, soporte" aria-controls="lista-proyectos" />
+            <p className="project-count" role="status">{visibleProjects.length === 1 ? '1 proyecto encontrado' : `${visibleProjects.length} proyectos encontrados`}</p>
+            {visibleProjects.length === 0 && <button className="reset-filters" onClick={() => { setFilter('Todos'); setSearch(''); }}>Limpiar búsqueda y filtros</button>}
+            <div className="project-grid" id="lista-proyectos">
+              {projects.map((project) => (
+                <article className={`project-card${visibleProjects.includes(project) ? '' : ' is-hidden'}`} key={project.name}>
                   <div className="project-top"><span>{project.category}</span><span aria-hidden="true">↗</span></div>
                   <h3>{project.name}</h3><p>{project.description}</p><p className="stack">{project.stack}</p>
                   <ExternalLink href={project.url} className="project-link">Ver código en GitHub <span aria-hidden="true">→</span></ExternalLink>
@@ -191,8 +226,10 @@ function App() {
           <div className="actions contact-actions">
             <ExternalLink href={links.whatsapp} className="button primary">Contactar por WhatsApp <span aria-hidden="true">↗</span></ExternalLink>
             <a className="button secondary" href={links.email}>Enviar correo <span aria-hidden="true">↗</span></a>
+            <button className="button secondary" onClick={copyEmail}>Copiar correo</button>
             <button className="button secondary" onClick={() => window.print()}>Imprimir currículum</button>
           </div>
+          <p className="copy-status" role="status">{copyStatus}</p>
           <a className="email" href={links.email}>javiercito9456@gmail.com</a>
         </section>
       </main>
