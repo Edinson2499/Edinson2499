@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edinson Cáceres | Ingeniería de IA junior y Ciberseguridad junior · Bogotá</title>
+  <meta name="description" content="Estudiante de Ingeniería de Sistemas que busca oportunidades junior en ingeniería de IA y ciberseguridad. Proyectos de agentes, RAG, evaluación de LLMs y detección con MITRE ATT&CK. Bogotá, Colombia.">
+  <meta name="author" content="Edinson Javier Cáceres García">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="canonical" href="https://edinson2499.github.io/Edinson2499/">
+
+  <!-- Vista previa al compartir el enlace (LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Edinson Cáceres | Ingeniería de IA junior · Ciberseguridad junior">
+  <meta property="og:description" content="Busco oportunidades junior en ingeniería de IA y ciberseguridad. Proyectos de agentes, RAG, evaluación de LLMs y detección con MITRE ATT&CK. Bogotá, Colombia.">
+  <meta property="og:url" content="https://edinson2499.github.io/Edinson2499/">
+  <meta property="og:locale" content="es_CO">
+
+  <!-- Datos estructurados para buscadores -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Edinson Javier Cáceres García",
+    "jobTitle": "Ingeniería de IA junior · Ciberseguridad junior",
+    "address": {"@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO"},
+    "email": "mailto:javiercito9456@gmail.com",
+    "url": "https://edinson2499.github.io/Edinson2499/",
+    "sameAs": ["https://github.com/Edinson2499", "https://www.linkedin.com/in/edinson-caceres-25ab861bb/"],
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidad Antonio Nariño"},
+    "worksFor": {"@type": "Organization", "name": "Alkosto S.A."},
+    "knowsLanguage": ["es", "en"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --surface-2: #eef1f7;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #dbe1ea;
+      --accent: #0e7490;
+      --accent-soft: #e0f2f7;
+      --soporte: #1d4ed8;
+      --soporte-soft: #e3ebff;
+      --ia: #7c3aed;
+      --ia-soft: #efe7ff;
+      --seguridad: #047857;
+      --seguridad-soft: #dcf5ea;
+      --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 8px 24px rgba(15, 23, 42, .06);
+      --radius: 14px;
+      --font: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: "JetBrains Mono", "Cascadia Code", Consolas, "SFMono-Regular", monospace;
+      color-scheme: light;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1220;
+      --surface: #111a2e;
+      --surface-2: #17223a;
+      --text: #e6ebf5;
+      --muted: #9aa7bd;
+      --border: #24314d;
+      --accent: #22b8cf;
+      --accent-soft: #0f2f3a;
+      --soporte: #7aa2ff;
+      --soporte-soft: #16254a;
+      --ia: #b794ff;
+      --ia-soft: #261c45;
+      --seguridad: #4fd1a5;
+      --seguridad-soft: #0f2f27;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .25);
+      color-scheme: dark;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      margin: 0; font-family: var(--font); font-size: 16px; line-height: 1.6;
+      background: var(--bg); color: var(--text);
+      transition: background .25s ease, color .25s ease;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+    .skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 100; }
+    .skip:focus { left: 12px; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+    /* ---------- barra superior ---------- */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: saturate(160%) blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar .wrap { display: flex; align-items: center; gap: 16px; height: 64px; }
+    .brand { font-weight: 800; letter-spacing: -.02em; color: var(--text); text-decoration: none; white-space: nowrap; }
+    .brand span { color: var(--accent); }
+    .nav { display: flex; gap: 4px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+    .nav a {
+      color: var(--muted); text-decoration: none; font-size: .92rem; font-weight: 500;
+      padding: 6px 10px; border-radius: 8px; white-space: nowrap;
+    }
+    .nav a:hover { color: var(--text); background: var(--surface-2); }
+    .nav a.active { color: var(--accent); background: var(--accent-soft); }
+    .icon-btn {
+      display: inline-grid; place-items: center; width: 38px; height: 38px; flex: none;
+      border-radius: 10px; border: 1px solid var(--border); background: var(--surface);
+      color: var(--text); cursor: pointer; font-size: 1.05rem;
+    }
+    .icon-btn:hover { border-color: var(--accent); }
+
+    /* ---------- encabezado ---------- */
+    .hero { padding-block: 56px 28px; }
+    .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: start; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .85rem; font-weight: 600; color: var(--seguridad); background: var(--seguridad-soft); padding: 4px 12px; border-radius: 999px; }
+    .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 25%, transparent); }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.08; letter-spacing: -.035em; margin: 16px 0 8px; }
+    .headline { font-size: clamp(1.05rem, 2.2vw, 1.3rem); font-weight: 600; color: var(--muted); margin: 0 0 16px; min-height: 1.6em; }
+    .headline strong { color: var(--accent); font-weight: 700; }
+    .summary { max-width: 64ch; color: var(--text); margin: 0 0 22px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0; padding: 0; list-style: none; font-style: normal; font-size: .95rem; }
+    .contact li { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+    .contact a { color: var(--text); text-decoration: none; border-bottom: 1px dashed var(--border); }
+    .contact a:hover { color: var(--accent); border-color: var(--accent); }
+    .copy-btn { border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: .8rem; padding: 2px 6px; border-radius: 6px; }
+    .copy-btn:hover { background: var(--surface-2); color: var(--accent); }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px;
+      font-weight: 600; font-size: .95rem; text-decoration: none; cursor: pointer; border: 1px solid transparent;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    [data-theme="dark"] .btn-primary { color: #04131a; }
+    .btn-ghost { background: var(--surface); color: var(--text); border-color: var(--border); }
+    .stats { display: grid; gap: 10px; min-width: 210px; }
+    .stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow); }
+    .stat b { display: block; font-size: 1.5rem; letter-spacing: -.02em; line-height: 1.2; }
+    .stat span { color: var(--muted); font-size: .85rem; }
+
+    /* ---------- selector de enfoque ---------- */
+    .focus-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 8px 0 0;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; box-shadow: var(--shadow);
+    }
+    .focus-bar p { margin: 0 6px 0 0; font-size: .9rem; color: var(--muted); font-weight: 600; }
+    .chip {
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+      padding: 6px 14px; border-radius: 999px; font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer;
+      transition: background .15s, color .15s, border-color .15s;
+    }
+    .chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .chip[data-filter="soporte"][aria-pressed="true"],
+    .chip[data-focus="soporte"][aria-pressed="true"] { background: var(--soporte); border-color: var(--soporte); color: #fff; }
+    .chip[data-filter="ia"][aria-pressed="true"],
+    .chip[data-focus="ia"][aria-pressed="true"] { background: var(--ia); border-color: var(--ia); color: #fff; }
+    .chip[data-filter="seguridad"][aria-pressed="true"],
+    .chip[data-focus="seguridad"][aria-pressed="true"] { background: var(--seguridad); border-color: var(--seguridad); color: #fff; }
+    [data-theme="dark"] .chip[data-focus]:not([data-focus="todo"])[aria-pressed="true"],
+    [data-theme="dark"] .chip[data-filter]:not([data-filter="todo"]):not([data-filter="dev"])[aria-pressed="true"] { color: #0b1220; }
+    .share-link { margin-left: auto; font-size: .85rem; }
+
+    /* ---------- secciones ---------- */
+    section { padding-block: 40px 8px; }
+    h2 { font-size: 1.45rem; letter-spacing: -.02em; margin: 0 0 18px; display: flex; align-items: center; gap: 10px; }
+    h2::before { content: ""; width: 6px; height: 22px; border-radius: 3px; background: var(--accent); }
+    h3 { font-size: 1.08rem; margin: 0; letter-spacing: -.01em; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+    /* experiencia */
+    .timeline { display: grid; gap: 14px; }
+    .job { padding: 18px 20px; }
+    .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
+    .job .org { color: var(--accent); font-weight: 600; }
+    .job time, .period { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .job ul { margin: 10px 0 0; padding-left: 20px; }
+    .job li { margin: 3px 0; }
+    .job li::marker { color: var(--accent); }
+    .badge { display: inline-block; font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); vertical-align: middle; margin-left: 6px; }
+
+    /* proyectos */
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -4px 0 16px; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+    .project {
+      position: relative; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 8px;
+      transition: transform .2s ease, box-shadow .2s ease, opacity .25s ease, border-color .2s ease;
+    }
+    .project:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .project::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; border-radius: var(--radius) var(--radius) 0 0; background: var(--accent); }
+    .project[data-main="soporte"]::before { background: var(--soporte); }
+    .project[data-main="ia"]::before { background: var(--ia); }
+    .project[data-main="seguridad"]::before { background: var(--seguridad); }
+    .project p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .project ul.points { margin: 0; padding-left: 18px; font-size: .92rem; }
+    .project ul.points li { margin: 2px 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 0; padding: 0; list-style: none; }
+    .tags li { font-family: var(--mono); font-size: .74rem; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); color: var(--muted); }
+    .area { font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .area.soporte { color: var(--soporte); } .area.ia { color: var(--ia); } .area.seguridad { color: var(--seguridad); } .area.dev { color: var(--muted); }
+    .project .links { margin-top: auto; padding-top: 6px; font-size: .92rem; font-weight: 600; }
+    .project .links a { text-decoration: none; }
+    .project .links a:hover { text-decoration: underline; }
+    .featured-label { position: absolute; top: 12px; right: 12px; font-size: .7rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 999px; }
+    .dimmed, .js .reveal.visible.dimmed { opacity: .38; filter: saturate(.4); }
+    .dimmed:hover, .js .reveal.visible.dimmed:hover { opacity: .85; filter: none; }
+
+    /* habilidades */
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .skill-group { padding: 16px 18px; transition: opacity .25s ease; }
+    .skill-group h3 { font-size: .95rem; margin-bottom: 10px; }
+    .skill-group ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+    .skill-group li { font-size: .86rem; padding: 4px 10px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border); }
+    .skill-group[data-areas~="soporte"] h3 { color: var(--soporte); }
+    .skill-group[data-areas~="ia"] h3 { color: var(--ia); }
+    .skill-group[data-areas~="seguridad"] h3 { color: var(--seguridad); }
+
+    /* educación */
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .edu { padding: 18px 20px; }
+    .edu p { margin: 4px 0 0; color: var(--muted); }
+
+    footer { padding: 40px 0 56px; color: var(--muted); font-size: .88rem; text-align: center; }
+
+    .toast {
+      position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
+      background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: .9rem;
+      transition: opacity .2s, transform .2s; z-index: 100;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* animación de entrada (solo si JS está activo y el usuario no pidió reducir movimiento) */
+    .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
+    .js .reveal.visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      * { transition: none !important; }
+    }
+
+    @media (max-width: 760px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(3, 1fr); min-width: 0; }
+      .stat { padding: 10px 12px; }
+      .stat b { font-size: 1.15rem; }
+      .nav { display: none; }
+      .topbar .tools { margin-left: auto; }
+      .share-link { margin-left: 0; width: 100%; }
+    }
+
+    /* ---------- versión imprimible / PDF (pensada para ATS) ---------- */
+    @media print {
+      @page { size: A4; margin: 11mm 14mm; }
+      :root, [data-theme="dark"] {
+        --bg: #fff; --surface: #fff; --surface-2: #fff; --text: #000; --muted: #333; --border: #fff;
+        --accent: #000; --accent-soft: #fff; --shadow: none;
+      }
+      body { font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size: 10pt; line-height: 1.28; background: #fff; color: #000; }
+      .ico, .no-print, .topbar, .focus-bar, .filters, .actions, .copy-btn, .stats, .featured-label, .toast { display: none !important; }
+      .wrap { max-width: none; padding: 0; }
+      .hero { padding: 0 0 4pt; }
+      .job time, .period { font-variant-numeric: normal; }
+      .contact { gap: 2pt 12pt; font-size: 9.5pt; }
+      .hero-grid { display: block; }
+      .eyebrow { padding: 0; background: none; color: #000; font-weight: 400; }
+      .eyebrow::before { display: none; }
+      h1 { font-size: 20pt; margin: 4pt 0 2pt; }
+      .headline { font-size: 11.5pt; color: #000; margin-bottom: 6pt; }
+      .headline strong { color: #000; }
+      section { padding: 6pt 0 0; }
+      h2 { font-size: 12.5pt; margin: 0 0 5pt; border-bottom: 1px solid #000; padding-bottom: 2pt; text-transform: uppercase; letter-spacing: .03em; }
+      h2::before { display: none; }
+      h3 { font-size: 10.8pt; }
+      .card { border: 0; box-shadow: none; border-radius: 0; }
+      .job, .edu, .skill-group { padding: 0 0 4pt; }
+      .job ul { margin-top: 2pt; }
+      .job li { margin: 0; }
+      .edu p { margin: 0; }
+      .summary { margin-bottom: 6pt; }
+      .timeline, .projects, .skills, .two-col { display: block; }
+      .project { padding: 0 0 4pt; gap: 1pt; }
+      .project::before { display: none; }
+      .project p, .project ul.points { font-size: 10pt; }
+      .tags { display: inline; }
+      .tags li { display: inline; background: none; padding: 0; font-family: inherit; font-size: 9.5pt; }
+      .tags li:not(:last-child)::after { content: ", "; }
+      .skill-group ul { display: inline; }
+      .skill-group li { display: inline; border: 0; background: none; padding: 0; font-size: 10pt; }
+      .skill-group li:not(:last-child)::after { content: ", "; }
+      .skill-group h3 { display: inline; color: #000 !important; font-size: 10.5pt; }
+      .skill-group h3::after { content: ": "; }
+      .area, .badge { color: #000 !important; background: none; padding: 0; }
+      .dimmed, .js .reveal.visible.dimmed { opacity: 1 !important; filter: none !important; }
+      .project .links { padding-top: 0; }
+      .project .links a { font-size: 0; }
+      .project .links a::after { content: "Código: " attr(href); font-size: 9.5pt; font-weight: 400; }
+      /* sin posicionamiento ni transformaciones: así el texto del PDF queda en el orden de lectura (importante para ATS) */
+      *, *::before, *::after { position: static !important; transform: none !important; }
+      .contact a { border: 0; color: #000; }
+      .contact .print-url::after { content: " (" attr(href) ")"; }
+      a { color: #000; text-decoration: none; }
+      article, .job, .edu, .project { break-inside: avoid; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      footer { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="topbar no-print">
+    <div class="wrap">
+      <a class="brand" href="#inicio">Edinson<span>.</span></a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#educacion">Educación</a>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar a modo oscuro" title="Cambiar tema">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ================= ENCABEZADO ================= -->
+    <div class="wrap hero" id="inicio">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Disponible para cargos junior en IA y ciberseguridad · Bogotá</span>
+          <h1>Edinson Javier Cáceres García</h1>
+          <p class="headline" id="headline"><strong>Ingeniería de IA junior</strong> · <strong>Ciberseguridad junior</strong></p>
+          <p class="summary" id="summary">
+            Estudiante de Ingeniería de Sistemas y Computación con materias terminadas (grado en marzo de 2027), enfocado en
+            construir aplicaciones de IA con agentes, sistemas RAG y evaluación de LLMs, y en ciberseguridad defensiva.
+            Desarrollé LogHunter para detectar ataques en logs y mapearlos a MITRE ATT&amp;CK. Busco oportunidades junior en
+            ingeniería de IA y ciberseguridad; mi experiencia en soporte TI N1/N2 aporta criterio de operación y resolución
+            de incidentes.
+          </p>
+
+          <address>
+            <ul class="contact">
+              <li><span class="ico" aria-hidden="true">📍</span> Bogotá, Colombia</li>
+              <li><span class="ico" aria-hidden="true">✉️</span> <a href="mailto:javiercito9456@gmail.com" id="email">javiercito9456@gmail.com</a>
+                <button class="copy-btn no-print" type="button" data-copy="javiercito9456@gmail.com" aria-label="Copiar correo">Copiar</button></li>
+              <li><span class="ico" aria-hidden="true">📱</span> <a href="https://wa.me/573046611102" rel="noopener">+57 304 661 1102</a></li>
+              <li><span class="ico" aria-hidden="true">💼</span> <a class="print-url" href="https://www.linkedin.com/in/edinson-caceres-25ab861bb/" rel="noopener">LinkedIn</a></li>
+              <li><span class="ico" aria-hidden="true">🐙</span> <a class="print-url" href="https://github.com/Edinson2499" rel="noopener">GitHub</a></li>
+              <li><span class="ico" aria-hidden="true">🌐</span> Español nativo · Inglés B1</li>
+            </ul>
+          </address>
+
+          <div class="actions no-print">
+            <a class="btn btn-primary" href="./CV-Edinson-Caceres.pdf" download="CV-Edinson-Caceres.pdf">⬇ Descargar CV en PDF</a>
+            <a class="btn btn-ghost" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn-ghost" href="https://wa.me/573046611102" rel="noopener">Escribirme por WhatsApp</a>
+          </div>
+        </div>
+
+        <aside class="stats" aria-label="Resumen rápido">
+          <div class="stat"><b>N1/N2</b><span>Soporte TI en Alkosto</span></div>
+          <div class="stat"><b>6+ años</b><span>con equipos, redes y sistemas</span></div>
+          <div class="stat"><b>7</b><span>proyectos publicados en GitHub</span></div>
+        </aside>
+      </div>
+
+      <div class="focus-bar no-print" role="group" aria-label="Enfocar el CV en un área">
+        <p>Ver el CV enfocado en:</p>
+        <button class="chip" type="button" data-focus="todo" aria-pressed="true">Todo</button>
+        <button class="chip" type="button" data-focus="soporte" aria-pressed="false">Soporte TI</button>
+        <button class="chip" type="button" data-focus="ia" aria-pressed="false">IA aplicada</button>
+        <button class="chip" type="button" data-focus="seguridad" aria-pressed="false">Ciberseguridad</button>
+        <button class="copy-btn share-link" type="button" id="share-btn">🔗 Copiar enlace de esta versión</button>
+      </div>
+    </div>
+
+    <!-- ================= EXPERIENCIA ================= -->
+    <section id="experiencia" class="wrap">
+      <h2>Experiencia</h2>
+      <div class="timeline">
+        <article class="card job reveal">
+          <div class="job-head">
+            <h3>Cajero titular y Soporte TI N1/N2 <span class="badge">Actual</span></h3>
+            <time datetime="2024">2024 – actualidad</time>
+          </div>
+          <div class="org">Alkosto S.A. · Bogotá</div>
+          <ul>
+            <li>Delegado como soporte TI de nivel 1 y 2 de la tienda desde marzo de 2025, además de la operación de caja.</li>
+            <li>Diagnóstico y solución en sitio de fallas en puntos de venta (POS), periféricos, impresoras, datáfonos y conectividad.</li>
+            <li>Soporte a usuarios en el software comercial de la tienda.</li>
+            <li>Registro y escalamiento de incidentes a niveles superiores siguiendo los procesos de mesa de ayuda.</li>
+            <!-- AGREGA tus cifras reales, por ejemplo:
+            <li>Atiendo en promedio X incidentes al mes en una tienda de Y cajas; resuelvo en sitio cerca del Z % sin escalar.</li> -->
+          </ul>
+        </article>
+
+        <article class="card job reveal">
+          <div class="job-head">
+            <h3>Técnico de soporte y reparación</h3>
+            <time datetime="2023">2023 – 2024</time>
+          </div>
+          <div class="org">HyV Computadores</div>
+          <ul>
+            <li>Diagnóstico y reparación de computadores de escritorio y portátiles.</li>
+            <li>Instalación y configuración de sistemas operativos, controladores y redes.</li>
+            <li>Respaldo y recuperación de información de clientes.</li>
+          </ul>
+        </article>
+
+        <article class="card job reveal">
+          <div class="job-head">
+            <h3>Administración y soporte de sistemas</h3>
+            <time datetime="2022">2022 – 2024</time>
+          </div>
+          <div class="org">La Casona</div>
+          <ul>
+            <li>Apoyo administrativo y mantenimiento de los equipos de cómputo del negocio.</li>
+            <li>Administración de la red local y soporte a usuarios.</li>
+            <li>Gestión del sistema de facturación.</li>
+          </ul>
+        </article>
+
+        <article class="card job reveal">
+          <div class="job-head">
+            <h3>Mantenimiento de equipos y sistemas</h3>
+            <time datetime="2020">2020 – 2022</time>
+          </div>
+          <div class="org">El Cóndor · Bogotá</div>
+          <ul>
+            <li>Mantenimiento de los equipos y sistemas del negocio.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROYECTOS ================= -->
+    <section id="proyectos" class="wrap">
+      <h2>Proyectos</h2>
+      <div class="filters no-print" role="group" aria-label="Filtrar proyectos">
+        <button class="chip" type="button" data-filter="todo" aria-pressed="true">Todos</button>
+        <button class="chip" type="button" data-filter="soporte" aria-pressed="false">Soporte TI</button>
+        <button class="chip" type="button" data-filter="ia" aria-pressed="false">IA</button>
+        <button class="chip" type="button" data-filter="seguridad" aria-pressed="false">Ciberseguridad</button>
+        <button class="chip" type="button" data-filter="dev" aria-pressed="false">Desarrollo</button>
+      </div>
+
+      <div class="projects" id="project-list">
+        <article class="card project reveal" data-main="soporte" data-areas="soporte ia" data-rank="5">
+          <span class="area soporte">Soporte TI · IA</span>
+          <h3>SoporteTI-Agent</h3>
+          <p>Agente de IA que diagnostica incidentes de soporte técnico, consulta una base de conocimiento y escala a una persona cuando el caso lo requiere.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>Docker</li><li>AWS Lambda</li><li>pytest</li></ul>
+          <div class="links"><a href="https://github.com/Edinson2499/SoporteTI-Agent" rel="noopener">Ver código →</a></div>
+        </article>
+
+        <article class="card project reveal" data-main="seguridad" data-areas="seguridad soporte" data-rank="1">
+          <span class="featured-label">Destacado</span>
+          <span class="area seguridad">Ciberseguridad</span>
+          <h3>LogHunter</h3>
+          <p>Analizador de logs de SSH, sudo y servidores web que detecta ataques y genera reportes para un SOC.</p>
+          <ul class="points">
+            <li>8 reglas: fuerza bruta, password spraying, acceso tras fallos, inyección SQL, XSS, Log4Shell, escáneres.</li>
+            <li>Mapeo a MITRE ATT&amp;CK y reputación de IPs con AbuseIPDB y VirusTotal.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>MITRE ATT&amp;CK</li><li>SOC</li><li>IOCs</li><li>CI</li></ul>
+          <div class="links"><a href="https://github.com/Edinson2499/log-hunter" rel="noopener">Ver código →</a></div>
+        </article>
+
+        <article class="card project reveal" data-main="ia" data-areas="ia" data-rank="2">
+          <span class="featured-label">Destacado</span>
+          <span class="area ia">IA aplicada</span>
+          <h3>Store Ops Agent</h3>
+          <p>Agente con tool use, sin frameworks, para una tienda de barrio: consulta inventario, ventas y fiados con SQL de solo lectura y crea pendientes con aprobación humana.</p>
+          <ul class="points">
+            <li>Evaluación automática de 17 tareas, incluidas pruebas de inyección de prompt.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Function calling</li><li>SQLite</li><li>Ollama</li></ul>
+          <div class="links"><a href="https://github.com/Edinson2499/store-ops-agent" rel="noopener">Ver código →</a></div>
+        </article>
+
+        <article class="card project reveal" data-main="ia" data-areas="ia soporte" data-rank="3">
+          <span class="featured-label">Destacado</span>
+          <span class="area ia">IA aplicada</span>
+          <h3>RAG Production System</h3>
+          <p>Asistente RAG para soporte e incidentes operativos, expuesto como API, con búsqueda híbrida y citas a la fuente.</p>
+          <ul class="tags"><li>FastAPI</li><li>LangChain</li><li>PostgreSQL</li><li>pgvector</li><li>Docker</li><li>AWS EC2</li></ul>
+          <div class="links"><a href="https://github.com/Edinson2499/rag-production-system" rel="noopener">Ver código →</a></div>
+        </article>
+
+        <article class="card project reveal" data-main="ia" data-areas="ia" data-rank="4">
+          <span class="area ia">IA aplicada</span>
+          <h3>RAG Docs Assistant · Calendario DIAN</h3>
+          <p>Asistente local que responde preguntas sobre vencimientos tributarios de la DIAN y cita la fuente de cada respuesta.</p>
+          <ul class="tags"><li>Python</li><li>Ollama</li><li>RAG</li><li>Citas a la fuente</li></ul>
+          <div class="links"><a href="https://github.com/Edinson2499/rag-docs-assistant" rel="noopener">Ver código →</a></div>
+        </article>
+
+        <article class="card project reveal" data-main="dev" data-areas="dev" data-rank="6">
+          <span class="area dev">Desarrollo</span>
+          <h3>Planificador de procesos de CPU</h3>
+          <p>Simulador de estados de procesos, colas y algoritmos de planificación de CPU.</p>
+          <ul class="tags"><li>Java</li><li>Sistemas operativos</li></ul>
+          <div class="links"><a href="https://github.com/Edinson2499/Planificador-de-Procesos-de-CPU" rel="noopener">Ver código →</a></div>
+        </article>
+
+        <article class="card project reveal" data-main="dev" data-areas="dev" data-rank="7">
+          <span class="area dev">Desarrollo</span>
+          <h3>Gestión de citas médicas</h3>
+          <p>Aplicación web para agendar citas médicas y gestionar la parte administrativa.</p>
+          <ul class="tags"><li>Java</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <div class="links"><a href="https://github.com/Edinson2499/GestionCitasMedicas" rel="noopener">Ver código →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= HABILIDADES ================= -->
+    <section id="habilidades" class="wrap">
+      <h2>Habilidades técnicas</h2>
+      <div class="skills" id="skill-list">
+        <div class="card skill-group reveal" data-areas="soporte">
+          <h3>Soporte e infraestructura</h3>
+          <ul><li>Soporte N1/N2</li><li>Mesa de ayuda</li><li>ITIL v4</li><li>Jira Service Management</li><li>GLPI</li><li>Zammad</li><li>osTicket</li><li>Windows</li><li>Linux</li><li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>Hardware y periféricos</li><li>POS y datáfonos</li></ul>
+        </div>
+        <div class="card skill-group reveal" data-areas="ia">
+          <h3>IA y datos</h3>
+          <ul><li>Python</li><li>RAG</li><li>Agentes con tool use</li><li>Evaluación de LLMs</li><li>LangChain</li><li>Ollama</li><li>FastAPI</li><li>SQL</li><li>PostgreSQL / pgvector</li><li>MySQL</li></ul>
+        </div>
+        <div class="card skill-group reveal" data-areas="seguridad">
+          <h3>Ciberseguridad</h3>
+          <ul><li>Análisis de logs</li><li>MITRE ATT&amp;CK</li><li>Detección de fuerza bruta</li><li>Ataques web (OWASP)</li><li>Enriquecimiento de IOCs</li><li>AbuseIPDB / VirusTotal</li><li>Inyección de prompt en LLMs</li></ul>
+        </div>
+        <div class="card skill-group reveal" data-areas="dev soporte ia">
+          <h3>Desarrollo y nube</h3>
+          <ul><li>Git y GitHub</li><li>GitHub Actions</li><li>Docker</li><li>AWS EC2</li><li>AWS Lambda</li><li>Java</li><li>JavaScript</li><li>React</li><li>HTML/CSS</li><li>C++</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCACIÓN ================= -->
+    <section id="educacion" class="wrap">
+      <h2>Educación e idiomas</h2>
+      <div class="two-col">
+        <article class="card edu reveal">
+          <h3>Ingeniería de Sistemas y Computación</h3>
+          <p>Universidad Antonio Nariño · Materias terminadas · Grado: marzo de 2027</p>
+        </article>
+        <article class="card edu reveal">
+          <h3>Técnico en ensamble, mantenimiento de computadores y redes</h3>
+          <p>Instituto Coomuldesa · 2015 – 2017</p>
+        </article>
+        <article class="card edu reveal">
+          <h3>Idiomas</h3>
+          <p>Español: nativo · Inglés: B1</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap no-print">
+    Edinson Javier Cáceres García · Bogotá, Colombia · Publicado con GitHub Pages
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      document.documentElement.classList.add("js");
+      const $ = (s, root = document) => root.querySelector(s);
+      const $$ = (s, root = document) => [...root.querySelectorAll(s)];
+
+      // ---------- almacenamiento seguro (puede fallar en modo privado) ----------
+      const store = {
+        get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+        set(k, v) { try { localStorage.setItem(k, v); } catch { /* sin almacenamiento: no pasa nada */ } },
+      };
+
+      // ---------- mensajes ----------
+      const toast = $("#toast");
+      let toastTimer;
+      function notify(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+      async function copy(text, okMsg) {
+        try {
+          await navigator.clipboard.writeText(text);
+          notify(okMsg);
+        } catch {
+          notify("No se pudo copiar. Selecciónalo y cópialo manualmente.");
+        }
+      }
+
+      // ---------- tema claro / oscuro ----------
+      const themeBtn = $("#theme-toggle");
+      function applyTheme(theme) {
+        document.documentElement.dataset.theme = theme;
+        const dark = theme === "dark";
+        themeBtn.textContent = dark ? "☀️" : "🌙";
+        themeBtn.setAttribute("aria-label", dark ? "Cambiar a modo claro" : "Cambiar a modo oscuro");
+        $('meta[name="theme-color"]').setAttribute("content", dark ? "#0b1220" : "#f6f7fb");
+      }
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      applyTheme(store.get("theme") || (prefersDark ? "dark" : "light"));
+      themeBtn.addEventListener("click", () => {
+        const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(next);
+        store.set("theme", next);
+      });
+
+      // ---------- copiar correo ----------
+      $$("[data-copy]").forEach(btn => btn.addEventListener("click", () => copy(btn.dataset.copy, "Correo copiado ✓")));
+
+      // ---------- enfoque por área ----------
+      const FOCUS = {
+        todo: {
+          headline: '<strong>Ingeniería de IA junior</strong> · <strong>Ciberseguridad junior</strong>',
+          summary: $("#summary").textContent.trim(),
+        },
+        soporte: {
+          headline: '<strong>Soporte TI N1/N2</strong> · Mesa de ayuda · Redes · Automatización',
+          summary: "Técnico y estudiante de Ingeniería de Sistemas (materias terminadas, grado en marzo de 2027) con experiencia real como soporte TI de nivel 1 y 2 en Alkosto: puntos de venta, periféricos, datáfonos, conectividad y escalamiento de incidentes. Más de seis años trabajando con equipos, redes y sistemas, y proyectos propios que automatizan el diagnóstico de soporte con IA. Busco un rol de soporte TI o mesa de ayuda.",
+        },
+        ia: {
+          headline: '<strong>Ingeniería de IA junior</strong> · RAG · Agentes · Python',
+          summary: "Estudiante de Ingeniería de Sistemas (materias terminadas, grado en marzo de 2027) que construye aplicaciones con LLMs: sistemas RAG con búsqueda híbrida y citas, agentes con herramientas, aprobación humana y evaluación automática, y APIs con FastAPI desplegadas con Docker y AWS. Mi experiencia en soporte TI me da criterio para construir soluciones que funcionen en operación real. Busco un rol junior de ingeniería de IA.",
+        },
+        seguridad: {
+          headline: '<strong>Analista de ciberseguridad junior</strong> · SOC · Detección · MITRE ATT&amp;CK',
+          summary: "Estudiante de Ingeniería de Sistemas (materias terminadas, grado en marzo de 2027) con experiencia en soporte TI N1/N2 y enfoque en seguridad defensiva. Desarrollé LogHunter, una herramienta que detecta fuerza bruta, password spraying, accesos sospechosos y ataques web en logs, los mapea a MITRE ATT&CK y enriquece los IOCs con fuentes de reputación. También pruebo la resistencia de agentes de IA a la inyección de prompt. Busco un rol junior de SOC o ciberseguridad.",
+        },
+      };
+      const headline = $("#headline"), summary = $("#summary");
+      const projects = $$("#project-list .project"), skills = $$("#skill-list .skill-group");
+
+      function setPressed(selector, attr, value) {
+        $$(selector).forEach(b => b.setAttribute("aria-pressed", String(b.dataset[attr] === value)));
+      }
+      function arrange(area) {
+        // Ordena: primero lo relevante para el área, conservando el orden base dentro de cada grupo
+        projects.forEach(p => {
+          const match = area === "todo" || p.dataset.areas.split(" ").includes(area);
+          const primary = p.dataset.main === area;
+          p.style.order = area === "todo" ? p.dataset.rank : (primary ? 0 : match ? 10 : 20) + Number(p.dataset.rank);
+          p.classList.toggle("dimmed", !match);
+        });
+        skills.forEach(s => {
+          const match = area === "todo" || s.dataset.areas.split(" ").includes(area);
+          s.style.order = match ? 0 : 1;
+          s.classList.toggle("dimmed", !match);
+        });
+      }
+      function setFocus(area, { updateUrl = true } = {}) {
+        if (!FOCUS[area]) area = "todo";
+        headline.innerHTML = FOCUS[area].headline;
+        summary.textContent = FOCUS[area].summary;
+        setPressed(".focus-bar .chip", "focus", area);
+        setPressed(".filters .chip", "filter", area);
+        arrange(area);
+        if (updateUrl) {
+          const url = new URL(location.href);
+          area === "todo" ? url.searchParams.delete("enfoque") : url.searchParams.set("enfoque", area);
+          history.replaceState(null, "", url);
+        }
+      }
+      $$(".focus-bar .chip").forEach(b => b.addEventListener("click", () => setFocus(b.dataset.focus)));
+      $$(".filters .chip").forEach(b => b.addEventListener("click", () => {
+        const f = b.dataset.filter;
+        setPressed(".filters .chip", "filter", f);
+        if (f === "dev") { arrange("dev"); } else { setFocus(f); }
+      }));
+      $("#share-btn").addEventListener("click", () => copy(location.href, "Enlace copiado: compártelo con el reclutador ✓"));
+      setFocus(new URLSearchParams(location.search).get("enfoque") || "todo", { updateUrl: false });
+
+      // ---------- sección activa en el menú ----------
+      const navLinks = $$(".nav a");
+      const sections = navLinks.map(a => $(a.getAttribute("href")));
+      if ("IntersectionObserver" in window) {
+        const navObserver = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+            }
+          });
+        }, { rootMargin: "-45% 0px -50% 0px" });
+        sections.forEach(s => s && navObserver.observe(s));
+
+        // ---------- aparición suave al hacer scroll ----------
+        const revealObserver = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) { e.target.classList.add("visible"); revealObserver.unobserve(e.target); }
+          });
+        }, { threshold: .12 });
+        $$(".reveal").forEach(el => revealObserver.observe(el));
+      } else {
+        $$(".reveal").forEach(el => el.classList.add("visible"));
+      }
+      window.addEventListener("beforeprint", () => $$(".reveal").forEach(el => el.classList.add("visible")));
+    })();
+  </script>
+</body>
+</html>
