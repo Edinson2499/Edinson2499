@@ -23,4 +23,4 @@ Abre `http://127.0.0.1:8000`. Puedes elegir otro puerto con `python3 serve.py --
 
 ## Publicación
 
-El workflow `.github/workflows/pages.yml` compila el sitio y publica `portfolio/dist` en la rama `gh-pages` al actualizar `main`. GitHub Pages sirve esa rama en `https://edinson2499.github.io/Edinson2499/`.
+El workflow `.github/workflows/pages.yml` compila el sitio y lo despliega directamente a GitHub Pages desde `portfolio/dist` al actualizar `main`. GitHub Pages debe estar configurado con la fuente **GitHub Actions**. El sitio se publica en `https://edinson2499.github.io/Edinson2499/`.
