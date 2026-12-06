@@ -1,6 +1,6 @@
-# Currículum interactivo
+# Currículum web
 
-Sitio estático construido con React, JavaScript, HTML5 y CSS. Los datos del currículum y los proyectos se encuentran en `src/main.jsx`; no requiere base de datos ni servicios de backend.
+Sitio estático y adaptable construido en `index.html`, con estilos y JavaScript incluidos en el archivo. No requiere base de datos ni servicios externos. El botón de descarga entrega el PDF original desde `public/CV-Edinson-Caceres.pdf`.
 
 ## Desarrollo
 
@@ -23,4 +23,4 @@ Abre `http://127.0.0.1:8000`. Puedes elegir otro puerto con `python3 serve.py --
 
 ## Publicación
 
-El workflow `.github/workflows/pages.yml` compila y publica el sitio en GitHub Pages al actualizar `main`. En **Settings → Pages**, selecciona **GitHub Actions** como fuente. El sitio tendrá la dirección `https://edinson2499.github.io/Edinson2499/` cuando el despliegue termine correctamente.
+El workflow `.github/workflows/pages.yml` compila el sitio y publica `portfolio/dist` en la rama `gh-pages` al actualizar `main`. GitHub Pages sirve esa rama en `https://edinson2499.github.io/Edinson2499/`.
