@@ -1,35 +1,34 @@
-# Hi, I'm Edinson 👋
+# Edinson Javier Cáceres García
 
-**Computer and Systems Engineering student** focused on building practical skills in **applied AI, IT support, and cybersecurity**. I'm looking for junior opportunities where I can learn, contribute, and solve real technical problems.
+**Soporte TI | IA aplicada | Ciberseguridad junior**
 
-**Estudiante de Ingeniería de Sistemas y Computación**, enfocado en desarrollar habilidades prácticas en **IA aplicada, soporte TI y ciberseguridad**. Busco oportunidades junior donde pueda aprender, aportar y resolver problemas técnicos reales.
+Soy estudiante de Ingeniería de Sistemas y Computación, con materias terminadas y grado previsto para marzo de 2027. Tengo experiencia en soporte técnico a usuarios, equipos y operaciones comerciales, y desarrollo proyectos de IA aplicada y automatización. Busco oportunidades en soporte TI, ingeniería de IA junior y ciberseguridad junior.
 
-## Featured project / Proyecto destacado
+📍 Bogotá, Colombia · Español nativo · Inglés B1
 
-### [SoporteTI-Agent](https://github.com/Edinson2499/SoporteTI-Agent)
-A Python-based IT support assistant that analyzes incidents, consults a local knowledge base, suggests safe troubleshooting steps, and flags cases for human approval when guidance is missing. Includes a FastAPI service, automated tests, and deployment examples for AWS Lambda and EC2.
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contactar-25D366?logo=whatsapp&logoColor=white)](https://wa.me/573046611102)
+[![Correo](https://img.shields.io/badge/Correo-Escríbeme-D14836?logo=gmail&logoColor=white)](mailto:javiercito9456@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edinson-caceres-25ab861bb/)
 
-Agente de soporte TI en Python que analiza incidencias, consulta una base de conocimiento local, propone pasos seguros y solicita aprobación humana cuando no encuentra una guía. Incluye una API con FastAPI, pruebas automatizadas y ejemplos de despliegue en AWS Lambda y EC2.
+## Experiencia
 
-## Other projects / Otros proyectos
+- **Alkosto** (2024–actualidad): funciones delegadas de soporte TI nivel 1 y 2 desde marzo de 2025, diagnóstico de POS, periféricos y conectividad, soporte a software comercial y escalamiento de incidencias.
+- **La Casona** (2022–2024): administración y soporte de equipos, red local y facturación.
+- **HyV Computadores** (2023–2024): soporte freelance, reparación, instalación de sistemas, redes y respaldo de información.
+- **El Cóndor** (2020–2022): administración y mantenimiento de equipos, red local y facturación.
 
-- [CPU Process Scheduler](https://github.com/Edinson2499/Planificador-de-Procesos-de-CPU) — process scheduling simulation and performance metrics.
-- [C++ Data Structures](https://github.com/Edinson2499/c-data-structure) — small programs practicing data structures and algorithmic thinking.
-- [Java Projects](https://github.com/Edinson2499/JavaProjects) — Java practice projects.
+## Proyectos destacados
 
-## Skills in progress / Habilidades en desarrollo
+- [RAG Production System](https://github.com/Edinson2499/rag-production-system): asistente para soporte e incidencias con búsqueda híbrida y respuestas con referencias, desarrollado con FastAPI, LangChain y PostgreSQL/pgvector.
+- [SoporteTI-Agent](https://github.com/Edinson2499/SoporteTI-Agent): agente de soporte en Python con base de conocimiento, API y escalamiento para aprobación humana.
+- [Estructuras de datos en C++](https://github.com/Edinson2499/c-data-structure): ejercicios de programación y estructuras de datos.
 
-- **Programming:** Python, Java, C++
-- **AI & support:** applied AI concepts, knowledge-base-driven support workflows, troubleshooting
-- **APIs & cloud:** FastAPI, REST APIs, AWS Lambda, AWS EC2
-- **Career interests:** Junior AI Engineering, IT Support / Help Desk, Junior Cybersecurity
+## Herramientas y conocimientos
 
-I value clear documentation, safe troubleshooting, and knowing when to escalate an issue. My repositories show projects and learning in progress—not claims of professional experience.
+**Soporte y sistemas:** ITIL v4, gestión de incidentes, Windows, Linux, redes TCP/IP, DNS y DHCP, hardware y POS.
 
-Valoro la documentación clara, la resolución segura de problemas y saber cuándo escalar una incidencia. Mis repositorios muestran proyectos y aprendizaje en curso; no representan experiencia profesional que aún no tengo.
+**Desarrollo y datos:** Python, Java, C++, SQL, FastAPI, React, Docker y AWS EC2. Aprendizaje y proyectos en IA aplicada y ciberseguridad.
 
-## Contact / Contacto
+## Currículum interactivo
 
-Feel free to reach out through [GitHub](https://github.com/Edinson2499) about junior opportunities, collaboration, or feedback on my projects.
-
-Puedes contactarme por [GitHub](https://github.com/Edinson2499) para conversar sobre oportunidades junior, colaboración o comentarios sobre mis proyectos.
+El código de mi currículum web está en [`portfolio/`](portfolio/). Incluye experiencia, formación, proyectos y contacto; las instrucciones para ejecutarlo están en su [README](portfolio/README.md).
