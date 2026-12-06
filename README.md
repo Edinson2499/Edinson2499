@@ -1,5 +1,7 @@
 # Edinson Javier Cáceres García
 
+**Ingeniero de Sistemas y Computación en formación, con enfoque en IA aplicada y ciberseguridad.**
+
 **Soporte TI | IA aplicada | Ciberseguridad junior**
 
 Soy estudiante de Ingeniería de Sistemas y Computación, con materias terminadas y grado previsto para marzo de 2027. Tengo experiencia en soporte técnico a usuarios, equipos y operaciones comerciales, y desarrollo proyectos de IA aplicada y automatización. Busco oportunidades en soporte TI, ingeniería de IA junior y ciberseguridad junior.
